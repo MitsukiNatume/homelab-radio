@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-18",
+  "ja": {
+   "title": "Immich緊急修正、ESP32がLTEモデムに",
+   "seconds": 136.43
+  }
+ },
+ {
   "date": "2026-12-17",
   "ja": {
    "title": "Music Assistant 2.11、SmartThingsは有料化",
