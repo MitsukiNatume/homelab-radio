@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-25",
+  "ja": {
+   "title": "古いNASが夜勤に、1ドルのRISC-V基板",
+   "seconds": 191.93
+  }
+ },
+ {
   "date": "2026-12-24",
   "ja": {
    "title": "普段使いPCでHome Assistant、ESP32-S31がFeatherに",
