@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "ja": {
+   "title": "UniFiに重大な穴、ESP32でWindows 95",
+   "seconds": 196.19
+  }
+ },
+ {
   "date": "2026-12-30",
   "ja": {
    "title": "Livewire緊急修正、ミューオンで鐘が鳴る",
