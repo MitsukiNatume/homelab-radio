@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-01",
+  "ja": {
+   "title": "Pangolinに穴12件、Pico単体でLinux",
+   "seconds": 173.85
+  }
+ },
+ {
   "date": "2026-12-31",
   "ja": {
    "title": "UniFiに重大な穴、ESP32でWindows 95",
